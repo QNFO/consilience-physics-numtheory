@@ -180,7 +180,82 @@ Synthesize consilience between physics (quantum mechanics, quantum field theory,
 
 ---
 
-## §8 References
+## §8 Project Status (post-v1.0)
+
+**Project:** COMPLETE — all 7 phases executed.
+**DOI:** `10.5281/zenodo.21590155` (2026-07-26)
+**Distribution:** GitHub ✅ | R2 ✅ | D1 ✅ | KG ✅ (2 edges) | Zenodo ✅
+
+### Key Findings
+
+1. **Ostrowski's theorem is a proven selection rule** (certainty 5/5) — every physical theory using "distance" must specify its completion. Current physics operates exclusively at the ∞-place by convention, not necessity.
+
+2. **ZBW as ∞↔2 mixing is computationally modeled, experimentally untested** (certainty 2/5) — spin noise spectroscopy (P3-A) is the nearest-term experimental opportunity.
+
+3. **Bruhat-Tits tree mass spectrum has high numerology risk** (certainty 2/5, the weakest thesis) — requires a genuine pre-measurement prediction to graduate from fit to prediction.
+
+4. **Adelic QM exists as a mathematical framework** (Dragovich et al., 1987–present) but no complete adelic QFT has been constructed by any group.
+
+5. **The meta-principle "completion as universal pattern"** generalizes beyond physics to computation, biology, logic, and category theory — productive as a heuristic, not yet formalized as a theorem.
+
+---
+
+## §9 Forward Roadmap — What's Next
+
+### Track A: Experimental Validation
+
+| ID | Task | Timeline | Prerequisites |
+|:---|:-----|:----------|:---|
+| A1 | Execute P3-A: Spin noise spectroscopy for ultrametric clustering signature | 3–6 months | Hardware access (trapped ions / solid-state spin qubits), experimental collaboration |
+| A2 | Execute P3-B: Momentum-resolved EELS/RIXS for O_ZBW = 0 in Majorana systems | 1–2 years | Synchrotron/FEL facility access |
+| A3 | Execute P5-C7: Majorana qubit coherence time vs. Archimedean noise amplitude | 1–3 years | Majorana qubit platform access |
+
+**Decision gate:** If A1 returns negative (no ultrametric clustering beyond noise), Thesis 2 (ZBW = ∞↔2 mixing) is disconfirmed and the adelic physics programme must be substantially revised.
+
+### Track B: Foundational Mathematics
+
+| ID | Task | Timeline | Prerequisites |
+|:---|:-----|:----------|:---|
+| B1 | Derive prime set {2,3,5} from SU(3)×SU(2)×U(1) Bruhat-Tits building rank — eliminate empirical fitting | 1–3 months | Group theory literature, BT building theory for exceptional groups |
+| B2 | Construct adelic measurement theory — unitary evolution on 𝔸 + projection at ∞-place + decoherence mechanism | 6–12 months | Dragovich (2012) measurement paper as starting point |
+| B3 | Build p-adic QFT for ℚ₂ — renormalization, crossing symmetry, unitarity | Long-term (2–5 years) | Dragovich et al. adelic QM as foundation |
+| B4 | Develop "Ostrowski-type theorem for λ-calculus" — classify all consistent type system completions | Long-term | Type theory / proof theory / category theory |
+
+### Track C: Cross-Disciplinary Extensions
+
+| ID | Task | Timeline | Prerequisites |
+|:---|:-----|:----------|:---|
+| C1 | Test genetic code ultrametric hypothesis — codon substitution rates vs. p-adic distance from NCBI/Ensembl data | 1–3 months | Public genomic databases, bioinformatics pipeline |
+| C2 | Map geometric Langlands (Kapustin-Witten 2006) to adelic Dirac equation at all completions | 12–24 months | Langlands correspondence expertise |
+| C3 | Compute π×α relation from Tamagawa measure normalization explicitly | 3–6 months | Weil (1959) Tamagawa number theorem, measure theory on adelic groups |
+
+### Track D: Dissemination
+
+| ID | Task | Timeline | Prerequisites |
+|:---|:-----|:----------|:---|
+| D1 | Buffer social media post (Twitter, LinkedIn, Bluesky) — DOI + 1-sentence abstract | Today | BUFFER_TOKEN at %USERPROFILE%\buffer\token |
+| D2 | Submit paper.md to arXiv (hep-th / math-ph) | 1–2 days | arXiv endorsement or account with posting privileges |
+| D3 | Submit to journal (Foundations of Physics / PRA / NJP) — requires LaTeX conversion to sn-jnl.cls | 1–3 months | Paper in journal-ready format |
+| D4 | Register on OSF as preregistered synthesis (if qualifying under LLM-Executable Research Gate) | 1 week | OSF_TOKEN, populated registration_responses |
+
+### Track E: Integration with QNFO Ecosystem
+
+| ID | Task | Timeline | Prerequisites |
+|:---|:-----|:----------|:---|
+| E1 | Cross-reference with Ostrowski Phase 2 workstream (22/22 completed) — identify shared deliverables | 1 week | Ostrowski Phase 2 artifacts |
+| E2 | Link to Adelic Cross-Domain Program — unified BT tree geometry across mass spectrum, QEC, holography, Efimov | 1 week | Cross-Domain Program paper |
+| E3 | QRNG co-publication — convergence detection on independent hardware (ANU QRNG, PQS-3) | 1–3 months | QRNG API access, convergence detection pipeline |
+
+### Priority Order
+
+1. **D1 (Buffer dissemination)** — immediately executable, lowest barrier
+2. **C1 (Genetic code test)** — data is public, analysis is computational
+3. **B1 (Prime set derivation)** — highest-impact foundational fix
+4. **A1 (Spin noise spectroscopy)** — requires experimental collaboration but is the critical falsifiability test
+
+---
+
+## §10 References
 
 ### Source Documents
 - `_26206232844.md` — Adelic Core / Consilience Threads (Obsidian, 2026-07-25)
