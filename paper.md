@@ -137,7 +137,7 @@ The principle generalizes: the hardness of integer factorization (the basis of R
 
 π emerges from Archimedean constructions (circle geometry, Γ(1/2)²) and has no p-adic analog. This is a clue: π is not a fundamental constant but a measure-theoretic artifact of operating exclusively at the ∞-place.
 
-Weil's **Tamagawa number theorem** (1959) provides the mechanism: the volume of SL(n,ℚ)\SL(n,𝔸) with respect to the Tamagawa measure equals 1, and the Archimedean factor of the Tamagawa measure explicitly contributes π. This is a proven theorem — π enters adelic formulae through the measure normalization, not through the dynamics. In the full adelic theory, π should "cancel" via the product formula ∏_v |λ|_v = 1.
+Weil's **Tamagawa number theorem** (1959) provides the mechanism: the volume of $SL(n,\mathbb{Q}) \backslash SL(n,\mathbb{A})$ with respect to the Tamagawa measure equals 1, and the Archimedean factor of the Tamagawa measure explicitly contributes π. This is a proven theorem — π enters adelic formulae through the measure normalization, not through the dynamics. In the full adelic theory, π should "cancel" via the product formula ∏_v |λ|_v = 1.
 
 **Certainty:** `[established]` for the Tamagawa measure connection (Weil 1959, proven). `[speculative]` for the broader "transcendental numbers as projection artifacts" interpretation.
 
