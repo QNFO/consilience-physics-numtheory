@@ -1,0 +1,56 @@
+# Research project .gitignore — Phase 0
+# Ephemeral scripts (frequently contain hardcoded tokens during development)
+_*.py
+_*.js
+_*.sh
+
+# Secrets and tokens (NEVER commit)
+.env
+*.token
+*.secret
+keys.json
+credentials.json
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Pandoc intermediates
+paper.build.md
+
+# Node (if any scripts use npx)
+node_modules/
+
+# R2/wrangler
+.wrangler/
+
+# Ephemeral test output
+test_output/
+*.tmp
