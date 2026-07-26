@@ -21,7 +21,7 @@ We synthesize convergent evidence from physics (quantum mechanics, quantum field
 
 ## 1. Introduction
 
-The word "consilience" — coined by William Whewell in 1840 and revived by E.O. Wilson in 1998 — denotes the convergence of evidence from independent domains toward a unified explanation. The phrase captures a specific epistemological virtue: when two lines of inquiry that were developed independently, using different methods, for different purposes, nonetheless converge on the same structural conclusion, that convergence is evidence that the conclusion reflects something real about the world, not merely something convenient about the methods.
+The word "consilience" — coined by William Whewell in 1840 and revived by E.O. Wilson in 1998 — denotes the convergence of evidence from independent domains toward a unified explanation. The phrase captures a specific epistemological virtue: when two lines of inquiry that were developed independently, using different methods, for different purposes, nonetheless converge on the same structural conclusion, that convergence is evidence that the conclusion reflects something real about the world, not an artifact of the methods.
 
 This paper examines a specific candidate for consilience: the convergence between physics (quantum mechanics, quantum field theory, the Standard Model) and number theory (Ostrowski's theorem, Tate's thesis, the Riemann zeta function, Bruhat-Tits buildings). The convergence is anchored in a single mathematical fact: **Ostrowski's theorem (1916)** states that every non-trivial absolute value on the rational numbers ℚ is equivalent to either the standard Archimedean absolute value |·|_∞ or a p-adic absolute value |·|_p for some prime p. The completions of ℚ with respect to these absolute values are the real numbers ℝ and the p-adic numbers ℚ_p, and these are the ONLY consistent ways to assign "size" or "distance" to rational numbers.
 
@@ -99,7 +99,7 @@ In the adelic framework, ZBW is interpreted as **mixing between the ∞-place an
 
 Every consistent physical theory that uses "distance" or "magnitude" is constrained by Ostrowski: it must specify which completions of ℚ its dynamics operate in. Current physics implicitly chooses only the ∞-completion. This is not forced by any physical principle — it is a historical accident of differential calculus being developed over ℝ.
 
-The non-anthropocentric natural units framework (QNFO 2026) develops this argument systematically: strip away units → strip away logarithmic base → strip away the Archimedean continuum itself. At each layer, the surviving invariant is the integer N (Hilbert space dimension). Ostrowski's theorem then reveals that ℝ is merely one completion among infinitely many inequivalent ones.
+The non-anthropocentric natural units framework (QNFO 2026) develops this argument systematically: strip away units → strip away logarithmic base → strip away the Archimedean continuum itself. At each layer, the surviving invariant is the integer N (Hilbert space dimension). Ostrowski's theorem then reveals that ℝ is one completion among infinitely many inequivalent ones.
 
 Dragovich (2003) proved that adelic quantum mechanics is form-invariant under interchange of ℝ and ℚ_p — demonstrating that physics CAN be formulated democratically across completions without internal contradiction.
 
