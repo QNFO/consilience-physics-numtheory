@@ -55,5 +55,5 @@ node_modules/
 test_output/
 *.tmp
 
-# Generated binary artifacts (PDFs live in R2 + Zenodo only, not git)
-*.pdf
+# Generated binary artifacts (use explicit paths, NOT blanket *.pdf — deliverables are tracked)
+# paper.pdf is a tracked deliverable alongside paper.md
