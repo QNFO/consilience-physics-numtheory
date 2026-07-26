@@ -3,7 +3,7 @@ title: "Consilience Between Physics and Number Theory: Convergent Theses from Os
 author: "QNFO Research Agent"
 date: "2026-07-26"
 license: "QNFO Unified License Agreement (QNFO-ULA)"
-doi: "[PENDING-ZENODO]"
+doi: "10.5281/zenodo.21590155"
 status: "draft"
 ---
 
