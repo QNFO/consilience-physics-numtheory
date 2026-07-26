@@ -16,7 +16,7 @@ Synthesize consilience between physics (quantum mechanics, quantum field theory,
 
 ### 1.2 Core Claim Lock
 
-**Primary claim:** Ostrowski's theorem — which classifies the only non-trivial completions of ℚ as ℝ and ℚₚ for each prime p — is not merely a number-theoretic classification theorem. It is a universal template for understanding how any formal system that assigns "distance," "similarity," or "scale" partitions its base structure into inequivalent completions. Physics currently operates exclusively at the ∞-place (Archimedean completion). A democratic treatment of all completions — an adelic physics — reveals that phenomena like zitterbewegung, quantum error correction, and the Standard Model mass spectrum may be manifestations of the same underlying adelic geometry (the Bruhat-Tits tree product 𝒯₂ × 𝒯₃ × 𝒯₅).
+**Primary claim:** Ostrowski's theorem — which classifies the only non-trivial completions of ℚ as ℝ and ℚₚ for each prime p — is not a number-theoretic classification theorem. It is a universal template for understanding how any formal system that assigns "distance," "similarity," or "scale" partitions its base structure into inequivalent completions. Physics currently operates exclusively at the ∞-place (Archimedean completion). A democratic treatment of all completions — an adelic physics — reveals that phenomena like zitterbewegung, quantum error correction, and the Standard Model mass spectrum may be manifestations of the same underlying adelic geometry (the Bruhat-Tits tree product 𝒯₂ × 𝒯₃ × 𝒯₅).
 
 **Falsifiability conditions:**
 1. If spin noise spectroscopy (P3-A protocol) shows no ultrametric clustering beyond statistical noise, Thesis 2 (ZBW = ℝ/ℚ₂ mixing) is disconfirmed.
@@ -152,7 +152,7 @@ Synthesize consilience between physics (quantum mechanics, quantum field theory,
 | ID | Risk | Likelihood | Impact | Mitigation |
 |:---|:---|:---|:---|:---|
 | R-01 | External literature search returns insufficient papers to establish scholarly context | Medium | High | Broaden search terms, include adjacent domains (p-adic string theory, non-archimedean geometry, Langlands physics) |
-| R-02 | Theses rely on computational models not independently verified | Medium | High | Clearly label computational-only claims as `[COMPUTATIONAL-ONLY: not experimentally verified]` |
+| R-02 | Theses rely on computational models not independently verified | Medium | High | Label computational-only claims as `[COMPUTATIONAL-ONLY: not experimentally verified]` |
 | R-03 | Pythagorean semigroup mass fits are numerological coincidence | High | High | Acknowledge explicitly; require prediction of NEW mass before measurement for validation; document the 2% tolerance limitation |
 | R-04 | π problem remains unresolved — no adelic analog of π found in literature | High | Medium | Document Tamagawa measure connection (Weil 1959) as partial resolution; flag as open problem |
 | R-05 | Full adelic QFT has not been constructed in external literature | High | Medium | Scope the project to QM-level adelic claims; do not claim QFT-level results without construction |

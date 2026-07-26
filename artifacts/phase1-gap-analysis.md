@@ -42,7 +42,7 @@ Ten QNFO papers matched the query "adelic physics p-adic quantum mechanics Ostro
 | Domain | QNFO Coverage | Papers |
 |:---|:---|:---|
 | **Adelic physics core thesis** | Comprehensive | Grand Synthesis, Adelic QEC, Pattern-Particle |
-| **ZBW as p-adic phenomenon** | Deeply developed | P1-P4 chain, ZBW ↔ p-Adic Anyons |
+| **ZBW as p-adic phenomenon** | Developed | P1-P4 chain, ZBW ↔ p-Adic Anyons |
 | **Ostrowski-based QEC** | Formulated | Adelic QEC paper, P5 |
 | **Bruhat-Tits trees for physics** | Formulated | p-Adic Braid Groups, Ultrametric Foundations |
 | **Non-anthropocentric natural units** | Formulated | Non-anthropocentric natural units paper |

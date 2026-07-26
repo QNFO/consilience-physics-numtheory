@@ -54,3 +54,6 @@ node_modules/
 # Ephemeral test output
 test_output/
 *.tmp
+
+# Generated binary artifacts (PDFs live in R2 + Zenodo only, not git)
+*.pdf
